@@ -1,0 +1,49 @@
+User-Agent: *
+Allow: /
+
+# Block low-value and duplicate URLs
+Disallow: /?s=
+Disallow: /search
+Disallow: /cgi-bin/
+Disallow: /*.json$
+
+# Allow important SEO files
+Allow: /robots.txt
+Allow: /sitemap.xml
+
+# Google crawler
+User-Agent: Googlebot
+Allow: /
+
+# Bing crawler
+User-Agent: Bingbot
+Allow: /
+
+# Other search and AI crawlers
+User-Agent: DuckDuckBot
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+# Block selected SEO data scrapers
+User-Agent: AhrefsBot
+Disallow: /
+
+User-Agent: SemrushBot
+Disallow: /
+
+User-Agent: MJ12bot
+Disallow: /
+
+User-Agent: DotBot
+Disallow: /
+
+User-Agent: DataForSeoBot
+Disallow: /
+
+# XML Sitemap
+Sitemap: https://mrtradern.site/sitemap.xml1

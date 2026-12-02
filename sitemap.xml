@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://mrtradern.site/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://images.pexels.com/photos/31650949/pexels-photo-31650949.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200</image:loc>
+      <image:title>MrTradern Trading Portfolio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.pexels.com/photos/8442325/pexels-photo-8442325.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200</image:loc>
+      <image:title>Gold Trading and Investment</image:title>
+    </image:image>
+  </url>
+
+</urlset>
